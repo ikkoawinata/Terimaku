@@ -310,11 +310,11 @@ function openSignOutModal() {
 const USER_MENU = [
   { label: 'Profile',            action: () => { window.location.href = 'profile.html'; } },
   { label: 'Account settings',   action: () => { window.location.href = 'settings.html'; } },
-  { label: 'Theme generator',    action: () => { window.location.href = 'theme.html'; } },
-  { label: 'Keyboard shortcuts', action: openShortcutsModal },
-  '-',
+  // { label: 'Theme generator',    action: () => { window.location.href = 'theme.html'; } },
+  // { label: 'Keyboard shortcuts', action: openShortcutsModal },
+  // '-',
   { label: 'Help & support',     action: () => { window.location.href = 'faq.html'; } },
-  { label: 'Lock screen',        action: () => { window.location.href = 'lock_screen.html'; } },
+  // { label: 'Lock screen',        action: () => { window.location.href = 'lock_screen.html'; } },
   { label: 'Sign out',           action: openSignOutModal }
 ];
 

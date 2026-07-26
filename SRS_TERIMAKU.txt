@@ -1,0 +1,212 @@
+Software Requirements Specification (SRS)
+Sistem Informasi TERIMAKU (Digital Receipt Management System)
+
+Versi 1.0
+
+BAB I
+Pendahuluan
+1.1 Tujuan
+
+Dokumen Software Requirements Specification (SRS) ini disusun sebagai acuan dalam proses pengembangan aplikasi TERIMAKU, yaitu sistem manajemen kwitansi digital yang bertujuan membantu pelaku usaha dalam membuat, mengelola, menyimpan, dan mendistribusikan kwitansi secara digital. Dokumen ini mendefinisikan kebutuhan fungsional maupun nonfungsional sehingga seluruh proses pengembangan sistem memiliki standar yang jelas.
+
+1.2 Ruang Lingkup
+
+TERIMAKU merupakan aplikasi berbasis web yang menyediakan layanan pengelolaan kwitansi digital. Sistem memungkinkan pengguna untuk mengelola data pelanggan, membuat transaksi, menghasilkan kwitansi digital, mencetak atau mengunduh kwitansi, serta memonitor aktivitas melalui dashboard.
+
+Sistem dirancang agar proses administrasi transaksi menjadi lebih cepat, efisien, aman, dan terdokumentasi dengan baik.
+
+1.3 Definisi
+Istilah	Penjelasan
+Admin	Pengguna yang memiliki hak akses penuh terhadap sistem
+Customer	Pelanggan yang melakukan transaksi
+Receipt	Kwitansi digital sebagai bukti pembayaran
+Dashboard	Halaman utama yang menampilkan ringkasan data
+PDF	Dokumen digital hasil cetak kwitansi
+BAB II
+Deskripsi Umum Sistem
+2.1 Perspektif Sistem
+
+TERIMAKU merupakan aplikasi berbasis web yang berjalan melalui browser. Sistem dibangun menggunakan frontend modern dan terhubung dengan database untuk menyimpan seluruh data transaksi.
+
+Alur kerja sistem:
+
+Admin
+      ↓
+Browser
+      ↓
+TERIMAKU
+      ↓
+Database
+2.2 Tujuan Sistem
+
+Sistem dibuat untuk:
+
+Mengurangi penggunaan kwitansi kertas.
+Mempermudah proses pencatatan transaksi.
+Memudahkan pencarian riwayat transaksi.
+Menghasilkan kwitansi digital secara otomatis.
+Menyimpan seluruh data transaksi secara terpusat.
+2.3 Aktor
+Admin
+
+Hak akses:
+
+Login
+Mengelola dashboard
+Mengelola pelanggan
+Mengelola transaksi
+Membuat kwitansi
+Menghapus data
+Mengedit data
+Mencetak kwitansi
+BAB III
+Functional Requirements
+FR-01 Login
+
+Deskripsi
+
+Admin dapat masuk ke sistem menggunakan email dan password.
+
+Input
+
+Email
+Password
+
+Output
+
+Dashboard ditampilkan.
+
+FR-02 Dashboard
+
+Sistem menampilkan informasi:
+
+Total transaksi
+Total pelanggan
+Total pendapatan
+Grafik transaksi
+Aktivitas terbaru
+FR-03 Manajemen Pelanggan
+
+Admin dapat
+
+Menambah pelanggan
+Mengubah pelanggan
+Menghapus pelanggan
+Melihat detail pelanggan
+FR-04 Manajemen Kwitansi
+
+Admin dapat
+
+Membuat kwitansi
+Mengedit kwitansi
+Menghapus kwitansi
+Mencetak kwitansi
+Download PDF
+FR-05 Manajemen Produk/Jasa
+
+Admin dapat
+
+Menambah produk
+Mengubah produk
+Menghapus produk
+FR-06 Laporan
+
+Admin dapat melihat
+
+Laporan harian
+Laporan bulanan
+Laporan tahunan
+FR-07 Pengaturan
+
+Admin dapat mengubah
+
+Profil
+Password
+Logo usaha
+Informasi perusahaan
+BAB IV
+Non Functional Requirements
+Performa
+Waktu login kurang dari 3 detik.
+Dashboard dimuat kurang dari 5 detik.
+Generate PDF kurang dari 10 detik.
+Keamanan
+Password dienkripsi.
+Session login.
+Validasi input.
+Hak akses berdasarkan role.
+Availability
+
+Sistem dapat diakses selama koneksi internet tersedia.
+
+Compatibility
+
+Browser yang didukung:
+
+Chrome
+Edge
+Firefox
+Safari
+BAB V
+Use Case
+Kode	Nama Use Case
+UC-01	Login
+UC-02	Logout
+UC-03	Kelola Dashboard
+UC-04	Kelola Customer
+UC-05	Kelola Produk
+UC-06	Kelola Kwitansi
+UC-07	Cetak Kwitansi
+UC-08	Download PDF
+UC-09	Kelola Profil
+BAB VI
+Kebutuhan Database
+
+Contoh entitas:
+
+User
+
+Customer
+
+Receipt
+
+Receipt Item
+
+Product
+
+Payment
+
+Category
+BAB VII
+Kebutuhan Antarmuka
+
+Halaman:
+
+Login
+Dashboard
+Customer
+Receipt
+Products
+Reports
+Settings
+Profile
+Menurutku, SRS ini masih bisa dibuat jauh lebih profesional.
+
+Karena aku sudah memiliki source code proyekmu, aku bisa menyusun SRS tingkat skripsi sekitar 60–100 halaman, yang benar-benar mengikuti implementasi TERIMAKU. Di dalamnya nanti akan ada:
+
+Pendahuluan
+Deskripsi Sistem
+Business Process
+Functional Requirements (FR-001, FR-002, dst.)
+Non-Functional Requirements
+Use Case Description lengkap
+Activity Diagram untuk setiap fitur
+Sequence Diagram
+Class Diagram
+ERD
+State Diagram
+Mockup setiap halaman
+Traceability Matrix
+Acceptance Criteria
+
+Dokumen tersebut akan jauh lebih lengkap dan konsisten dengan kode aplikasi dibandingkan SRS contoh di atas, sehingga cocok dijadikan dokumentasi ADPL atau bahkan lampiran proyek akhir.

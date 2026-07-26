@@ -10,63 +10,11 @@
 // `data-page` highlight match. The parent stays expanded if any child matches.
 export const NAV = [
   {
-    label: 'General',
+    label: '',
     items: [
-      {
-        text: 'Dashboards', icon: 'dashboard',
-        children: [
-          { key: 'dashboard',   href: 'index.html',  text: 'Operations' },
-          { key: 'dashboard-2', href: 'index2.html', text: 'Analytics' },
-          { key: 'dashboard-3', href: 'index3.html', text: 'Sales' },
-          { key: 'dashboard-4', href: 'index4.html', text: 'System health' }
-        ]
-      },
-      {
-        text: 'Forms', icon: 'forms', badge: { text: 'Hot', cls: 'badge-red' },
-        children: [
-          { key: 'forms',            href: 'form.html',            text: 'General' },
-          { key: 'form-advanced',    href: 'form_advanced.html',   text: 'Advanced controls' },
-          { key: 'form-buttons',     href: 'form_buttons.html',    text: 'Buttons' },
-          { key: 'form-upload',      href: 'form_upload.html',     text: 'Upload' },
-          { key: 'form-validation',  href: 'form_validation.html', text: 'Validation' },
-          { key: 'form-wizards',     href: 'form_wizards.html',    text: 'Wizard' }
-        ]
-      },
-      {
-        text: 'Tables', icon: 'tables',
-        children: [
-          { key: 'tables',         href: 'tables.html',         text: 'Static' },
-          { key: 'tables-dynamic', href: 'tables_dynamic.html', text: 'Dynamic' }
-        ]
-      },
-      {
-        text: 'Charts', icon: 'charts', badge: { text: 'New', cls: 'badge-teal' },
-        children: [
-          { key: 'charts',       href: 'chartjs.html',     text: 'Chart cards' },
-          { key: 'echarts',      href: 'echarts.html',     text: 'ECharts gallery' },
-          { key: 'other-charts', href: 'other_charts.html', text: 'SVG charts' }
-        ]
-      },
-      { key: 'calendar', href: 'calendar.html', text: 'Calendar', icon: 'calendar' },
-      { key: 'map',      href: 'map.html',      text: 'Map',      icon: 'map' }
-    ]
-  },
-  {
-    label: 'Apps',
-    items: [
-      { key: 'chat',          href: 'chat.html',          text: 'Chat',          icon: 'chat', badge: { text: '3', cls: 'badge-teal' } },
-      { key: 'inbox',         href: 'inbox.html',         text: 'Inbox',         icon: 'mail' },
-      { key: 'kanban',        href: 'kanban.html',        text: 'Kanban',        icon: 'kanban' },
-      { key: 'files',         href: 'file_manager.html',  text: 'Files',         icon: 'files' },
-      { key: 'notifications', href: 'notifications.html', text: 'Notifications', icon: 'bell' }
-    ]
-  },
-  {
-    label: 'E-commerce',
-    items: [
-      { key: 'storefront', href: 'e_commerce.html',    text: 'Storefront', icon: 'shop' },
-      { key: 'product',    href: 'product_detail.html', text: 'Product',   icon: 'tag' },
-      {
+      { key:'dashboard', text: 'Dashboards', icon: 'dashboard', href:'index.html' },
+      {key: 'notifications', href: 'notifications.html', text: 'Notifications', icon: 'bell'},
+       {
         text: 'Orders', icon: 'cart',
         children: [
           { key: 'orders',       href: 'orders.html',       text: 'All orders' },
@@ -74,45 +22,9 @@ export const NAV = [
         ]
       },
       { key: 'invoice', href: 'invoice.html',        text: 'Invoice', icon: 'receipt' },
-      { key: 'pricing', href: 'pricing_tables.html', text: 'Pricing', icon: 'price' }
-    ]
-  },
-  {
-    label: 'Projects',
-    items: [
-      { key: 'projects',       href: 'projects.html',       text: 'All projects', icon: 'projects' },
-      { key: 'project-detail', href: 'project_detail.html', text: 'Project detail', icon: 'pages' }
-    ]
-  },
-  {
-    label: 'UI library',
-    items: [
-      { key: 'ui',         href: 'general_elements.html', text: 'Elements',   icon: 'ui' },
-      { key: 'widgets',    href: 'widgets.html',          text: 'Widgets',    icon: 'pages', badge: { text: '5', cls: 'badge-blue' } },
-      { key: 'playground', href: 'playground.html',       text: 'Playground', icon: 'code',  badge: { text: 'New', cls: 'badge-teal' } },
-      { key: 'theme',      href: 'theme.html',            text: 'Theme',      icon: 'paint', badge: { text: 'New', cls: 'badge-teal' } },
-      { key: 'typography', href: 'typography.html',       text: 'Typography', icon: 'type' },
-      { key: 'icons',      href: 'icons.html',            text: 'Icons',      icon: 'icons' },
-      { key: 'media',      href: 'media_gallery.html',    text: 'Media',      icon: 'media' }
-    ]
-  },
-  {
-    label: 'Admin',
-    items: [
-      { key: 'users',           href: 'contacts.html',         text: 'Contacts',        icon: 'users' },
-      { key: 'user_management', href: 'user_management.html',  text: 'User management', icon: 'profile' },
-      { key: 'profile',         href: 'profile.html',          text: 'Your profile',    icon: 'profile' },
+        { key: 'profile',         href: 'profile.html',          text: 'Your profile',    icon: 'profile' },
       { key: 'settings',        href: 'settings.html',         text: 'Settings',        icon: 'settings' },
       { key: 'faq',             href: 'faq.html',              text: 'Help center',     icon: 'help' }
-    ]
-  },
-  {
-    label: 'Layouts',
-    items: [
-      { key: 'fixed-sidebar', href: 'fixed_sidebar.html', text: 'Fixed sidebar', icon: 'layout' },
-      { key: 'fixed-footer',  href: 'fixed_footer.html',  text: 'Fixed footer',  icon: 'layout' },
-      { key: 'level2',        href: 'level2.html',        text: 'Nested page',   icon: 'pages' },
-      { key: 'plain',         href: 'plain_page.html',    text: 'Blank',         icon: 'pages' }
     ]
   }
 ];
@@ -193,8 +105,8 @@ export function renderSidebar(activeKey) {
   return `
     <aside class="sidebar" aria-label="Primary navigation">
       <div class="sidebar-brand">
-        <div class="brand-icon">G</div>
-        <div class="brand-name">Gentelella <small>v4</small></div>
+        <div class="brand-icon">T</div>
+        <div class="brand-name">Terimaku <small>v1</small></div>
       </div>
       <nav class="sidebar-nav">${groups}</nav>
       <div class="sidebar-footer">
@@ -233,10 +145,6 @@ export function renderTopbar(breadcrumb) {
         <kbd>⌘K</kbd>
       </div>
       <div class="topbar-right">
-        <a class="tb-btn tb-docs" href="https://gentelella.colorlib.com/docs/" target="_blank" rel="noopener" title="Documentation">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h11a4 4 0 014 4v13H8a4 4 0 01-4-4V4z"/><path d="M4 17a4 4 0 014-4h11"/></svg>
-          <span>Docs</span>
-        </a>
         <button class="tb-btn theme-toggle" type="button" title="Toggle theme" aria-label="Toggle theme" aria-pressed="false">
           <svg class="theme-icon-light" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
           <svg class="theme-icon-dark" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -245,9 +153,7 @@ export function renderTopbar(breadcrumb) {
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3a6 6 0 00-6 6c0 6-3 7-3 7h18s-3-1-3-7a6 6 0 00-6-6z"/><path d="M10.5 21a1.5 1.5 0 003 0"/></svg>
           <span class="dot"></span>
         </button>
-        <button class="tb-btn tb-messages" type="button" title="Messages" aria-label="Messages" aria-haspopup="dialog" aria-expanded="false">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 6 10-6"/></svg>
-        </button>
+
         <button class="tb-avatar" type="button" aria-label="Account menu" aria-haspopup="menu" aria-expanded="false">A</button>
       </div>
     </header>

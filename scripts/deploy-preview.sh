@@ -36,9 +36,9 @@ rm -f dist/stats.html
 # Root redirect so the bare slug URL navigates to the dashboard.
 cat > dist/index.html <<'EOF'
 <!DOCTYPE html>
-<meta http-equiv="refresh" content="0;url=production/index.html">
-<link rel="canonical" href="production/index.html">
-<title>Gentelella v4</title>
+<meta http-equiv="refresh" content="0;url=production/index2.html">
+<link rel="canonical" href="production/index2.html">
+<title>Terimaku v1</title>
 EOF
 
 LONG_CACHE='Cache-Control: public, max-age=31536000, immutable'
